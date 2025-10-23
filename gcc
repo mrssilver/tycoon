@@ -1,0 +1,10 @@
+tycoon.c:41:9: warning: excess elements in array initializer
+        "Free Parking", "Strand", "Chance", "Fleet Street"
+        ^~~~~~~~~~~~~~
+tycoon.c:50:9: warning: excess elements in array initializer
+        0, 220, 0, 220
+        ^
+tycoon.c:59:9: warning: excess elements in array initializer
+        0, 18, 0, 18
+        ^
+3 warnings generated.
